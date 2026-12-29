@@ -1,5 +1,5 @@
 
-# ÉLAN Fashion - Featured Product Section
+# ELAN Fashion - Featured Product Section
 
 A responsive fashion e-commerce product section built
 using HTML, CSS and vanilla JavaScript.
