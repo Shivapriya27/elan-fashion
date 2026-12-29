@@ -68,7 +68,7 @@ and simulated inventory after refreshing the page.
 The product images are AI-generated placeholder
 assets created for this demonstration.
 ## Live Demo
-Live deployment link will be added after deployment.
+https://shivapriya27.github.io/elan-fashion/
 ## Author
 
 Shivapriya Sheri
