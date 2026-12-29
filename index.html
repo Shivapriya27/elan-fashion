@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ELAN Fashion - Everyday essentials, elevated.">
+    <title>ÉLAN | Everyday Essentials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">
+        Complimentary shipping on orders above ₹1,999
+    </div>
+
+    <header class="header">
+        <a href="#" class="logo">ÉLAN<span>.</span></a>
+
+        <nav aria-label="Main navigation">
+            <a href="#">Home</a>
+            <a href="#featured">Shop</a>
+            <a href="#recommendations">Collections</a>
+        </nav>
+
+        <div class="cart" aria-live="polite">
+            <svg width="23" height="25" viewBox="0 0 24 24"
+                 fill="none" stroke="currentColor" stroke-width="1.5"
+                 aria-hidden="true">
+                <path d="M4 7h16l1 14H3L4 7z"/>
+                <path d="M8 9V6a4 4 0 0 1 8 0v3"/>
+            </svg>
+            Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured" id="featured">
+
+            <div class="product-gallery">
+                <span class="product-badge">BESTSELLER</span>
+
+                <img
+                    id="product-image"
+                    src="images/tshirt-beige.jpg"
+                    alt="Essential oversized tee in Sand Beige"
+                >
+
+                <p class="image-caption">
+                    THE EVERYDAY EDIT — 01
+                </p>
+            </div>
+
+            <div class="product-details">
+
+                <p class="eyebrow">THE EVERYDAY COLLECTION</p>
+
+                <h1>Essential<br>Oversized Tee</h1>
+
+                <p class="price">₹999.00</p>
+
+                <p class="description">
+                    Your everyday essential, reimagined.
+                    Crafted for effortless comfort with a relaxed
+                    silhouette and a timeless finish.
+                </p>
+
+                <hr>
+
+                <fieldset class="variant-group">
+                    <legend>
+                        Colour —
+                        <strong id="selected-color">Sand Beige</strong>
+                    </legend>
+
+                    <div class="color-options">
+                        <button type="button"
+                            class="color-btn beige active"
+                            data-color="beige"
+                            aria-label="Sand Beige"
+                            aria-pressed="true">
+                        </button>
+
+                        <button type="button"
+                            class="color-btn black"
+                            data-color="black"
+                            aria-label="Classic Black"
+                            aria-pressed="false">
+                        </button>
+
+                        <button type="button"
+                            class="color-btn white"
+                            data-color="white"
+                            aria-label="Cloud White"
+                            aria-pressed="false">
+                        </button>
+
+                        <button type="button"
+                            class="color-btn olive"
+                            data-color="olive"
+                            aria-label="Muted Olive"
+                            aria-pressed="false">
+                        </button>
+                    </div>
+                </fieldset>
+
+                <fieldset class="variant-group">
+                    <legend>
+                        Size —
+                        <strong id="selected-size">Select a size</strong>
+                    </legend>
+
+                    <div class="size-options" id="size-options">
+                    </div>
+
+                    <p class="size-hint">
+                        Crossed-out sizes are unavailable.
+                    </p>
+                </fieldset>
+
+                <p id="stock-status" class="stock-status"
+                   aria-live="polite">
+                    Please select a size
+                </p>
+
+                <button type="button" id="add-to-cart"
+                        class="add-to-cart" disabled>
+                    SELECT A SIZE
+                </button>
+
+                <p id="cart-message" class="cart-message"
+                   role="status"></p>
+
+                <div class="product-benefits">
+                    <span>✓ Premium cotton</span>
+                    <span>✓ Easy returns</span>
+                    <span>✓ Secure checkout</span>
+                </div>
+
+                <details>
+                    <summary>Product details</summary>
+                    <p>
+                        Soft cotton fabric, relaxed oversized fit,
+                        dropped shoulders and a classic crew neckline.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Care instructions</summary>
+                    <p>
+                        Machine wash cold. Wash with similar colours.
+                        Do not bleach. Air dry for best results.
+                    </p>
+                </details>
+
+            </div>
+        </section>
+
+        <section class="recommendations" id="recommendations">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>You may also like</h2>
+                </div>
+
+                <div class="carousel-controls">
+                    <button type="button" id="prev-btn"
+                            aria-label="Previous products">
+                        &#8592;
+                    </button>
+                    <button type="button" id="next-btn"
+                            aria-label="Next products">
+                        &#8594;
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-row" id="product-row"
+                 tabindex="0" aria-label="Recommended products">
+
+                <article class="product-card">
+                    <img src="images/product-1.jpg"
+                         alt="Classic linen shirt" loading="lazy">
+                    <h3>Classic Linen Shirt</h3>
+                    <p>₹1,499.00</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/product-2.jpg"
+                         alt="Relaxed wide-leg trousers" loading="lazy">
+                    <h3>Relaxed Trousers</h3>
+                    <p>₹1,799.00</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/product-3.jpg"
+                         alt="Everyday ribbed tank" loading="lazy">
+                    <h3>Everyday Ribbed Tank</h3>
+                    <p>₹699.00</p>
+                </article>
+
+                <article class="product-card">
+                    <img src="images/product-4.jpg"
+                         alt="Soft knit cardigan" loading="lazy">
+                    <h3>Soft Knit Cardigan</h3>
+                    <p>₹1,999.00</p>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">ÉLAN<span>.</span></a>
+        <p>Everyday essentials, elevated.</p>
+        <p class="copyright">
+            &copy; 2026 ÉLAN Fashion. Demo storefront.
+        </p>
+    </footer>
+
+</body>
+</html>
